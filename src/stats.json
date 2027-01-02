@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2027-01-01T11:10:38+00:00",
+  "fetched_at": "2027-01-02T10:28:10+00:00",
   "created_at": "2024-02-27T14:39:15Z",
   "followers": 1,
   "repos": 12,
   "stars": 0,
-  "commits_total": 333,
-  "contributions_last_year": 373,
+  "commits_total": 338,
+  "contributions_last_year": 378,
   "languages": [
     {
       "name": "Python",
-      "pct": 81.9
+      "pct": 82.2
     },
     {
       "name": "TypeScript",
-      "pct": 14.2
+      "pct": 14.0
     },
     {
       "name": "CSS",
@@ -21,7 +21,7 @@
     },
     {
       "name": "JavaScript",
-      "pct": 0.8
+      "pct": 0.7
     },
     {
       "name": "HTML",
@@ -45,7 +45,7 @@
       "name": "crossword-that-learns",
       "url": "https://github.com/anushkarajput-dev/crossword-that-learns",
       "description": "A news crossword creator that improves itself from how three reader personas play",
-      "pushed_at": "2026-12-31",
+      "pushed_at": "2027-01-02",
       "language": "Python",
       "release": null
     },
